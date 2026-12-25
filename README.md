@@ -2,6 +2,9 @@
 
 A self-hosted "game shelf" for your own collection. It stores everything locally in the browser — no accounts, no cloud, no telemetry.
 
+<img width="1917" height="943" alt="image" src="https://github.com/user-attachments/assets/59c26965-93b2-4318-9efd-3c52c5d56635" />
+
+
 ## What it does
 
 - **Library view** — tall (2:3) cover-art shelves with platform badges, sortable by Title, Date, Publisher, or System, plus a Recent sort.
